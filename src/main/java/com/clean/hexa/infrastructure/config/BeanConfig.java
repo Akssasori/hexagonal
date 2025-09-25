@@ -1,7 +1,7 @@
 package com.clean.hexa.infrastructure.config;
 
-import com.clean.hexa.adapters.outbound.messaging.StudentEventPublisher;
-import com.clean.hexa.adapters.outbound.repositories.StudentRepository;
+import com.clean.hexa.application.port.outbound.StudentEventPublisher;
+import com.clean.hexa.application.port.outbound.StudentRepository;
 import com.clean.hexa.application.service.StudentService;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

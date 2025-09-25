@@ -1,4 +1,4 @@
-package com.clean.hexa.adapters.outbound.messaging;
+package com.clean.hexa.application.port.outbound;
 
 import com.clean.hexa.domain.model.Student;
 

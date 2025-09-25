@@ -1,6 +1,7 @@
-package com.clean.hexa.adapters.outbound.repositories;
+package com.clean.hexa.infrastructure.adapters.outbound.repositories;
 
-import com.clean.hexa.adapters.outbound.entities.StudentEntity;
+import com.clean.hexa.infrastructure.adapters.outbound.entities.StudentEntity;
+import com.clean.hexa.application.port.outbound.StudentRepository;
 import com.clean.hexa.domain.model.Student;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Repository;

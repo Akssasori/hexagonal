@@ -1,4 +1,4 @@
-package com.clean.hexa.adapters.inbound;
+package com.clean.hexa.infrastructure.adapters.inbound;
 
 import com.clean.hexa.application.port.inbound.StudentUseCase;
 import com.clean.hexa.domain.model.Student;

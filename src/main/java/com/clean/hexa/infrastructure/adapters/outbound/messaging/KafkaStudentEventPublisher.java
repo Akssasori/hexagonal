@@ -1,5 +1,6 @@
-package com.clean.hexa.adapters.outbound.messaging;
+package com.clean.hexa.infrastructure.adapters.outbound.messaging;
 
+import com.clean.hexa.application.port.outbound.StudentEventPublisher;
 import com.clean.hexa.domain.model.Student;
 import lombok.RequiredArgsConstructor;
 import org.springframework.kafka.core.KafkaTemplate;

@@ -1,8 +1,8 @@
 package com.clean.hexa.application.service;
 
 import com.clean.hexa.application.port.inbound.StudentUseCase;
-import com.clean.hexa.adapters.outbound.messaging.StudentEventPublisher;
-import com.clean.hexa.adapters.outbound.repositories.StudentRepository;
+import com.clean.hexa.application.port.outbound.StudentEventPublisher;
+import com.clean.hexa.application.port.outbound.StudentRepository;
 import com.clean.hexa.domain.model.Student;
 import lombok.RequiredArgsConstructor;
 

@@ -1,4 +1,4 @@
-package com.clean.hexa.adapters.outbound.entities;
+package com.clean.hexa.infrastructure.adapters.outbound.entities;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
